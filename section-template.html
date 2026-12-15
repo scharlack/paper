@@ -1,0 +1,35 @@
+<!--
+  SECTION TEMPLATE for index.html (this file isn't part of the site)
+
+  Copy the <section> below into index.html, just above </main>.
+  Change the id, title, text and media. The id becomes the link:
+  id="new-piece" -> scharlack.com/paper/#new-piece. The menu updates itself.
+
+  Videos:
+    play button with sound:      controls playsinline preload="metadata"
+    GIF-style silent loop:       autoplay muted loop playsinline preload="metadata"
+  Images side by side:           wrap them in <div class="row"> and keep their width/height numbers accurate
+-->
+
+<section id="new-piece">
+  <h2>New Piece</h2>
+  <p class="intro">Description goes here.</p>
+
+  <figure>
+    <figcaption>Caption goes here</figcaption>
+    <img loading="lazy" src="media/your-image.jpg" width="1600" height="1200" alt="Short description of the image">
+  </figure>
+
+  <figure>
+    <figcaption>Caption for a video (play button, with sound)</figcaption>
+    <video src="media/your-video.mp4" poster="media/your-video.jpg" controls playsinline preload="metadata"></video>
+  </figure>
+
+  <figure>
+    <figcaption>Two or more images side by side</figcaption>
+    <div class="row">
+      <img loading="lazy" src="media/left.jpg" width="900" height="1200" alt="">
+      <img loading="lazy" src="media/right.jpg" width="1200" height="1200" alt="">
+    </div>
+  </figure>
+</section>

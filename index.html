@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper Engineering — Jeremy Scharlack</title>
+<meta name="description" content="Paper engineering by Jeremy Scharlack: process, animations and templates.">
+
+<!-- Link preview when the URL is texted or posted -->
+<meta property="og:title" content="Paper Engineering — Jeremy Scharlack">
+<meta property="og:description" content="Process, animations and templates.">
+<meta property="og:image" content="https://scharlack.com/paper/media/self-portrait-finished.jpg">
+<meta property="og:url" content="https://scharlack.com/paper/">
+
+<!-- Adobe Fonts Web Project (Roc Grotesk Regular + Medium, Roc Grotesk Condensed Black) -->
+<link rel="stylesheet" href="https://use.typekit.net/fcv8nmi.css">
+<link rel="icon" href="https://scharlack.com/v5/wp-content/uploads/2022/05/JS-Favicon-150x150.png" sizes="32x32">
+<link rel="icon" href="https://scharlack.com/v5/wp-content/uploads/2022/05/JS-Favicon-300x300.png" sizes="192x192">
+<link rel="apple-touch-icon" href="https://scharlack.com/v5/wp-content/uploads/2022/05/JS-Favicon-300x300.png">
+<!-- Bump ?v= after editing style.css or script.js so browsers fetch the new copy -->
+<link rel="stylesheet" href="style.css?v=3">
+<script src="script.js?v=3" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <a class="site-title" href="#top">
+    <span class="name">Jeremy Scharlack</span>
+    <span class="subtitle">Paper Engineering</span>
+  </a>
+  <button class="menu-button" type="button" aria-label="Menu" aria-expanded="false">
+    <svg class="icon-open" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M2 8h28M2 16h28M2 24h28" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+    <svg class="icon-close" viewBox="0 0 32 32" width="32" height="32" aria-hidden="true"><path d="M5 5l22 22M27 5L5 27" stroke="currentColor" stroke-width="2" fill="none"/></svg>
+  </button>
+  <nav class="site-nav"><!-- filled automatically from the sections below --></nav>
+</header>
+
+<main id="top">
+
+<!-- =============================================================
+     FLAG
+     ============================================================= -->
+<section id="flag">
+  <h2>Flag</h2>
+  <p class="intro">An animation of air moving over a flag was simulated in 3D. All 12 frames of that animation were created as paper objects. Supports were added on the bottom and sides so the flags hold their shape. Each frame, including supports, was folded from a single sheet of paper.</p>
+
+  <figure>
+    <figcaption>Animation of the 3D flag (top) and the paper flag (bottom)</figcaption>
+    <!-- Plays like a GIF: silent, automatic, looping -->
+    <video src="media/flag-animation.mp4" poster="media/flag-animation.jpg" width="900" height="900" autoplay muted loop playsinline preload="metadata"></video>
+  </figure>
+
+  <figure>
+    <figcaption>3D forms</figcaption>
+    <img src="media/flag-3d-forms.jpg" width="1601" height="1201" alt="The 12 folded paper flag frames in a row">
+  </figure>
+
+  <figure>
+    <figcaption>How they were folded</figcaption>
+    <img loading="lazy" src="media/flag-folding-1.jpg" width="1601" height="1016" alt="Flat paper nets for the flag frames">
+    <img loading="lazy" src="media/flag-folding-2.jpg" width="1601" height="1202" alt="Partly folded flag frames">
+  </figure>
+</section>
+
+<!-- =============================================================
+     JITTERBUGS
+     ============================================================= -->
+<section id="jitterbugs">
+  <h2>Jitterbugs</h2>
+  <p class="intro">Experimenting with folding boxes</p>
+
+  <figure>
+    <figcaption>No adhesive needed folding jitterbug</figcaption>
+    <img loading="lazy" src="media/jitterbug-no-adhesive.jpg" width="1601" height="1601" alt="Folded jitterbug next to its flat template">
+    <p class="note">Download the template <a href="templates/jitterbug-template-no-adhesive.pdf" download>here</a>, or see the <a href="templates/jitterbug-presentation.pdf">full presentation</a>.</p>
+  </figure>
+
+  <figure>
+    <figcaption>Folding jitterbug using adhesive</figcaption>
+    <!-- "split": one tall image on the left, two stacked on the right -->
+    <div class="split">
+      <img loading="lazy" src="media/jitterbug-adhesive-template.jpg" width="1196" height="1728" alt="Flat jitterbug template">
+      <img loading="lazy" src="media/jitterbug-adhesive-1.jpg" width="1072" height="834" alt="Hand holding the folded jitterbug, open">
+      <img loading="lazy" src="media/jitterbug-adhesive-2.jpg" width="1072" height="834" alt="Hand holding the folded jitterbug, closed">
+    </div>
+    <p class="note">Download the template <a href="templates/jitterbug-template-adhesive.pdf" download>here</a>, or see the <a href="templates/jitterbug-presentation.pdf">full presentation</a>.</p>
+  </figure>
+
+  <figure>
+    <figcaption>Any-size jitterbug app (<a href="#">link here</a>)</figcaption>
+    <!-- Linked images open the link instead of enlarging -->
+    <a href="#"><img loading="lazy" src="media/jitterbug-app.jpg" width="1601" height="1804" alt="Screenshot of the jitterbug app"></a>
+  </figure>
+</section>
+
+<!-- =============================================================
+     MIND BLOWN
+     ============================================================= -->
+<section id="mind-blown">
+  <h2>Mind Blown</h2>
+  <p class="intro">A popup of a man with his head exploding</p>
+
+  <figure>
+    <video src="media/mind-blown.mp4" poster="media/mind-blown.jpg" width="1280" height="720" controls playsinline preload="metadata"></video>
+  </figure>
+</section>
+
+<!-- =============================================================
+     SELF PORTRAIT POPUP
+     ============================================================= -->
+<section id="self-portrait-popup">
+  <h2>Self Portrait Popup</h2>
+  <p class="intro">Taking a 3D scan of my face and turning it into a popup using wall and riser folds.</p>
+
+  <figure>
+    <video src="media/self-portrait.mp4" poster="media/self-portrait.jpg" width="1280" height="720" controls playsinline preload="metadata"></video>
+    <!-- "row": images side by side, sized automatically so they share one height -->
+    <div class="row">
+      <img loading="lazy" src="media/self-portrait-glasses.jpg" width="934" height="1286" alt="The finished popup held open">
+      <img loading="lazy" src="media/self-portrait-with-jeremy.jpg" width="1300" height="1286" alt="Jeremy holding the popup next to his face">
+    </div>
+  </figure>
+
+  <figure>
+    <figcaption>The popup was created from 18 wall folds, plus glasses</figcaption>
+    <img loading="lazy" src="media/self-portrait-wall-folds.jpg" width="1601" height="1200" alt="The 18 cut wall-fold pieces laid out on a cutting mat, with the glasses">
+  </figure>
+
+  <figure>
+    <figcaption>The popup was created from a 3D scan of my head</figcaption>
+    <div class="row">
+      <img loading="lazy" src="media/self-portrait-3d-scan.jpg" width="1601" height="1327" alt="3D scan of Jeremy's head in 3D software">
+      <img loading="lazy" src="media/self-portrait-scan-app.jpg" width="624" height="1356" alt="Phone app capturing the 3D scan">
+    </div>
+    <img loading="lazy" src="media/self-portrait-finished.jpg" width="1601" height="1878" alt="The finished self portrait popup">
+  </figure>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <span><b>Jeremy Scharlack</b> Paper Engineering</span>
+  <a href="https://paper.scharlack.com">paper.scharlack.com</a>
+</footer>
+
+<div class="lightbox" hidden><img alt=""></div>
+
+</body>
+</html>
